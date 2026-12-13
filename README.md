@@ -49,13 +49,13 @@ Jeda 1 detik (`Thread.sleep`) sengaja ditambahkan sebagai simulasi agar proses "
 ## Screenshot
 
 ### Tampilan awal
-![Tampilan awal](screenshot/1-tampilan-awal.png)
+![Tampilan awal](screenshot%20db/1.%20tampilan%20awal.png)
 
 ### Proses Saving (tombol nonaktif)
-![Saving](screenshot/2-saving.png)
+![Saving](screenshot%20db/2.%20tampilan%20saving.png)
 
 ### Data berhasil ditambahkan
-![Data ditambah](screenshot/3-data-ditambah.png)
+![Data ditambah](screenshot%20db/3.%20tampilan%20tambah.png)
 
 ### Pembayaran tersimpan
-![Lunas](screenshot/4-lunas.png)
+![Lunas](screenshot%20db/tampilan%20lunas.png)
